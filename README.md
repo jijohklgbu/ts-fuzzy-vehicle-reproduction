@@ -1,2 +1,19 @@
-# ts-fuzzy-vehicle-reproduction
-Experiment code and archived data for the 16-page single-input Takagi–Sugeno vehicle-control manuscript.
+# Takagi–Sugeno Fuzzy Vehicle Experiments
+
+This repository accompanies the 16-page manuscript *Inverse Optimal-Control Distillation for Takagi–Sugeno Fuzzy Vehicle Systems* by Chengyu Huang, Zecheng Yuan, and Nallappan Gunasekaran. The manuscript studies a single front-steering input, five cost features, and a 20-node Takagi–Sugeno observer-based controller. The archived experiments contain model and CARLA simulations.
+
+- [Download the source and experiment-data archives](../../releases/tag/v1.0.0)
+- [Download the compact headline evidence](headline-evidence.zip)
+
+## Experiment archives
+
+| Study | Recorded scope | Location |
+| --- | --- | --- |
+| Objective-consistent inverse-cost fit | 240 contexts and 3,360 candidates | Compact headline evidence |
+| Multi-node model comparison | 6,480 runs and 2,332,800 control samples | Model raw archives, parts 1–3 |
+| Matched Town06 development comparison | 45 cells, 282,193 whole-run records, and 18,000 fixed-score records | Town06 raw archives, parts 1–3 |
+| Prior demonstrations, controller calibration, integration, and CARLA studies | Supporting experiments reported in the simulation section | Supporting data archives |
+
+Extract the source archive and the selected data archives into a fresh directory. The data archives preserve repository-relative paths. Extract every part for a complete multi-part study. Use the source archive's setup instructions and the study manifests to identify the inputs, scripts, and expected outputs. CARLA runtime steps require the matching simulator and map assets. The archived outputs and saved-data checks can be inspected independently of a new simulation run.
+
+The release includes SHA-256 checksums for the packaged files. Numerical records retain their archived values and unsuccessful outcomes. Portable metadata identifies any changes to local filesystem references. No software or data license has been specified.
