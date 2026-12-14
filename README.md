@@ -1,6 +1,6 @@
 # Takagi–Sugeno Fuzzy Vehicle Experiments
 
-This repository accompanies the 16-page manuscript *Inverse Optimal-Control Distillation for Takagi–Sugeno Fuzzy Vehicle Systems* by Chengyu Huang, Zecheng Yuan, and Nallappan Gunasekaran. The manuscript studies a single front-steering input, five cost features, and a 20-node Takagi–Sugeno observer-based controller. The archived experiments contain model and CARLA simulations.
+This repository accompanies the manuscript *Inverse Optimal-Control Distillation for Takagi–Sugeno Fuzzy Vehicle Systems* by Chengyu Huang, Zecheng Yuan, Guici Chen, and Nallappan Gunasekaran. The manuscript studies a single front-steering input, five cost features, and a 20-node Takagi–Sugeno observer-based controller. The archived experiments contain model and CARLA simulations.
 
 - [Download the source and experiment-data archives](../../releases/tag/v1.0.0)
 - [Download the compact headline evidence](headline-evidence.zip)
